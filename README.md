@@ -150,7 +150,7 @@ docker run --rm --platform linux/amd64 -v `pwd`:/data pengsherry/replidec_plus:v
   sh ReplidecPlus/utility/fasta2list.sh your_query_seq.fasta sequence.list split_dir 
 
   ## for Docker (this will add /data prefix for each sequence)
-  docker run --rm --platform linux/amd64 -v `pwd`:/data pengsherry/replidec_plus:v2.2 conda run -n RP_base sh /data/utility/fasta2list.sh /data/example/sequences.fasta /data/example/sequence.list /data/example/sequence_split
+  docker run --rm --platform linux/amd64 -v `pwd`:/data pengsherry/replidec_plus:v2.2 conda run -n RP_base sh ReplidecPlus/utility/fasta2list.sh /data/example/sequences.fasta /data/example/sequence.list /data/example/sequence_split
   ```
 
 ### Output (`-o`)
