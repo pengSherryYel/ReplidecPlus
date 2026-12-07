@@ -126,7 +126,7 @@ You can also mount everything by yourself, for more detail, please check https:/
 And please **DO NOT FORGET to put your input in your mounted local folder**, so that the software can access them.
 ```
 ## for Docker
-docker run --rm --platform linux/amd64 -v `pwd`:/data pengsherry/replidec_plus:v2.1 conda run -n RP_base python ReplidecPlus/ReplidecPlus.py -i /data/example/sequence.list -o /data/example/repliplus_v2.1 -t 2 -r -rf -p -pf -d -df -b -bf
+docker run --rm --platform linux/amd64 -v `pwd`:/data pengsherry/replidec_plus:v2.2 conda run -n RP_base python ReplidecPlus/ReplidecPlus.py -i /data/example/sequence.list -o /data/example/repliplus_v2.2 -t 2 -r -rf -p -pf -d -df -b -bf
 ```
 
 ### INPUT (TEXT OR FASTA file) (`-i`)
@@ -150,7 +150,7 @@ docker run --rm --platform linux/amd64 -v `pwd`:/data pengsherry/replidec_plus:v
   sh ReplidecPlus/utility/fasta2list.sh your_query_seq.fasta sequence.list split_dir 
 
   ## for Docker (this will add /data prefix for each sequence)
-  docker run --rm --platform linux/amd64 -v `pwd`:/data pengsherry/replidec_plus:v2.1 conda run -n RP_base sh /data/utility/fasta2list.sh /data/example/sequences.fasta /data/example/sequence.list /data/example/sequence_split
+  docker run --rm --platform linux/amd64 -v `pwd`:/data pengsherry/replidec_plus:v2.2 conda run -n RP_base sh /data/utility/fasta2list.sh /data/example/sequences.fasta /data/example/sequence.list /data/example/sequence_split
   ```
 
 ### Output (`-o`)
@@ -215,7 +215,7 @@ python ../ReplidecPlus.py -i sequence.list -o example_repliplus -t 4 -r -b -p -d
 cd ReplidecPlus 
 docker run --rm --platform linux/amd64 -v `pwd`:/data pengsherry/replidec_plus:v2.2 conda run -n RP_base sh /data/utility/fasta2list.sh /data/example/sequences.fasta /data/example/sequence.list /data/example/sequence_split
 
-docker run --rm --platform linux/amd64 -v `pwd`:/data pengsherry/replidec_plus:v2.2 conda run -n RP_base python ReplidecPlus/ReplidecPlus.py -i /data/example/sequence.list -o /data/example/repliplus_v2.1 -t 2 -r -rf -p -pf -d -df -b -bf
+docker run --rm --platform linux/amd64 -v `pwd`:/data pengsherry/replidec_plus:v2.2 conda run -n RP_base python ReplidecPlus/ReplidecPlus.py -i /data/example/sequence.list -o /data/example/repliplus_v2.2 -t 2 -r -rf -p -pf -d -df -b -bf
 ```
 
 ## Known issues
